@@ -1,4 +1,4 @@
-# MindLab-Silent-coders
+# MindLab-SilentCoders
 Έργο της ομάδας MindLab-Silent coders για τον 8ο ΠΑΝΕΛΛΗΝΙΟ ΔΙΑΓΩΝΙΣΜΟ ΑΝΟΙΧΤΩΝ ΤΕΧΝΟΛΟΓΙΩΝ ΣΤΗΝ ΕΚΠΑΙΔΕΥΣΗ
 
 Παιχνίδι εκμάθησης νοηματικής 
